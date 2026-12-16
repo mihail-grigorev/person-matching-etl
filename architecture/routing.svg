@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="303" viewBox="0 0 1200 303" font-family="Segoe UI,Arial,sans-serif"><title>Кого можно объединить автоматически?</title><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#546983"/></marker></defs><rect x="0" y="0" width="1200" height="303" rx="18" fill="#f3f7fa" stroke="none"/>
+<rect x="0" y="0" width="1200" height="108" rx="0" fill="#102b44" stroke="none"/>
+<rect x="32" y="26" width="86" height="56" rx="10" fill="#5146a6" stroke="none"/>
+<text x="75" y="63" font-size="26" fill="white" font-weight="700" text-anchor="middle">ETL</text>
+<text x="143" y="54" font-size="31" fill="white" font-weight="700" text-anchor="start">Кого можно объединить автоматически?</text>
+<text x="144" y="83" font-size="19" fill="#c4dbe8" font-weight="400" text-anchor="start">Правила сопоставления ФИО   /   Маршрутизация после проверок exact и pattern</text>
+<rect x="30" y="135" width="366" height="140" rx="14" fill="#fff" stroke="#cbd8e3"/>
+<rect x="48" y="158" width="6" height="93" rx="3" fill="#35516e" stroke="none"/>
+<text x="73" y="178" font-size="23" fill="#35516e" font-weight="700" text-anchor="start">score &lt; 0,80</text>
+<text x="73" y="216" font-size="26" fill="#142d44" font-weight="700" text-anchor="start">Новая запись</text>
+<text x="73" y="249" font-size="21" fill="#38516a" font-weight="400" text-anchor="start">Создать профиль</text>
+<rect x="416" y="135" width="366" height="140" rx="14" fill="#fff" stroke="#cbd8e3"/>
+<rect x="434" y="158" width="6" height="93" rx="3" fill="#98450f" stroke="none"/>
+<text x="459" y="178" font-size="23" fill="#98450f" font-weight="700" text-anchor="start">0,80 ≤ score &lt; 0,92</text>
+<text x="459" y="216" font-size="26" fill="#142d44" font-weight="700" text-anchor="start">Ручная проверка</text>
+<text x="459" y="249" font-size="21" fill="#38516a" font-weight="400" text-anchor="start">Передать стюарду</text>
+<rect x="802" y="135" width="366" height="140" rx="14" fill="#fff" stroke="#cbd8e3"/>
+<rect x="820" y="158" width="6" height="93" rx="3" fill="#06675c" stroke="none"/>
+<text x="845" y="178" font-size="23" fill="#06675c" font-weight="700" text-anchor="start">score ≥ 0,92</text>
+<text x="845" y="216" font-size="26" fill="#142d44" font-weight="700" text-anchor="start">Совпадение</text>
+<text x="845" y="249" font-size="21" fill="#38516a" font-weight="400" text-anchor="start">Связать с профилем</text>
+</svg>
